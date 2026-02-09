@@ -1,0 +1,13 @@
+match_id,date,status,stage,home_team,away_team,home_score,away_score,winner_side,is_draw,stadium
+M01,2025-12-21T20:00:00,Match Terminé,Group,MRC,COM,3,0,home,False,Prince Moulay Abdellah Stadium
+M02,2025-12-21T17:00:00,Match Terminé,Group,EGY,ZIM,2,0,home,False,Marrakech Stadium
+M03,2025-12-22T15:00:00,Match Terminé,Group,SEN,BOT,2,0,home,False,Stade Mohammed V
+M04,2025-12-22T18:00:00,Match Terminé,Group,CIV,GAB,1,1,,True,Grand Stade de Tanger
+M05,2025-12-22T21:00:00,Match Terminé,Group,ALG,SDN,0,0,,True,Adrar Stadium
+M06,2025-12-23T14:00:00,Match Terminé,Group,NGR,TAN,2,0,home,False,Fez Stadium
+M07,2025-12-23T17:00:00,Match Terminé,Group,TUN,UGA,1,0,home,False,Prince Moulay Abdellah Stadium
+M08,2025-12-23T20:00:00,Match Terminé,Group,CAM,MOZ,2,1,home,False,Marrakech Stadium
+M09,2025-12-24T15:00:00,Match Terminé,Group,MLI,ZMB,1,1,,True,Stade Mohammed V
+M10,2025-12-24T18:00:00,Match Terminé,Group,ZAF,ANG,0,0,,True,Grand Stade de Tanger
+M11,2025-12-24T21:00:00,Match Terminé,Group,GHA,BEN,1,0,home,False,Adrar Stadium
+M12,2025-12-25T18:00:00,Match Terminé,Group,COD,EQU,2,1,home,False,Fez Stadium
