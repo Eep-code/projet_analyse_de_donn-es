@@ -15,8 +15,8 @@ Ce projet est une application complète (Full-stack) permettant de scraper, trai
 
 ### 1. Cloner le projet
 ```bash
-git clone https://github.com/votre-username/can-2025-v1.git
-cd can-2025-v1
+git clone https://github.com/votre-username/projet_analyse_de_donn-es.git
+cd projet_analyse_de_donn-es
 ```
 
 ### 2. Configuration du Backend (Flask)
